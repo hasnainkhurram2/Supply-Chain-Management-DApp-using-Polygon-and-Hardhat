@@ -1,0 +1,18 @@
+node_modules
+.env
+
+# Local documentation (not tracked)
+docs/
+coverage
+coverage.json
+typechain
+typechain-types
+
+# Hardhat files
+cache
+artifacts
+
+# Frontend
+frontend/dist
+frontend/node_modules
+frontend/.env
